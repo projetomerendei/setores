@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>15ª Gerência Regional – Queimadas / PB</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="gov-divider" aria-hidden="true">
+      <span class="gov-stripe gov-yellow"></span>
+      <span class="gov-stripe gov-red"></span>
+      <span class="gov-stripe gov-blue"></span>
+      <span class="gov-stripe gov-green"></span>
+      <span class="gov-stripe gov-black"></span>
+    </div>
+    <div class="navbar-inner container">
+      <a href="#inicio" class="navbar-brand" aria-label="15ª GRE — Início">
+        <img src="public/logo_15gre.png" alt="15ª Gerência Regional de Educação">
+      </a>
+      <ul class="navbar-links" id="navLinks">
+        <li><a href="#inicio"      class="nav-link active" data-section="inicio">Início</a></li>
+        <li><a href="#escolas"     class="nav-link"        data-section="escolas">Escolas</a></li>
+        <li><a href="#indicadores" class="nav-link"        data-section="indicadores">Indicadores</a></li>
+        <li><a href="#setores"     class="nav-link"        data-section="setores">Setores</a></li>
+        <li><a href="#sobre"       class="nav-link"        data-section="sobre">Sobre</a></li>
+      </ul>
+      <button class="navbar-burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar-drawer" id="navDrawer">
+      <ul class="container">
+        <li><a href="#inicio"      class="drawer-link">Início</a></li>
+        <li><a href="#escolas"     class="drawer-link">Escolas</a></li>
+        <li><a href="#indicadores" class="drawer-link">Indicadores</a></li>
+        <li><a href="#setores"     class="drawer-link">Setores</a></li>
+        <li><a href="#sobre"       class="drawer-link">Sobre</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- FIM NAVBAR -->
+
+  <!-- HERO -->
+  <section id="inicio" class="hero-gre">
+    <div class="hero-gre-bg"></div>
+    <div class="hero-gre-dots"></div>
+    <div class="hero-gre-glow"></div>
+    <div class="container hero-gre-container">
+      <div class="hero-gre-grid">
+        <div class="hero-gre-left">
+
+          <div class="hero-gre-badge fade-up fade-up-1">
+            <svg width="12" height="12" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+            </svg>
+            ESTRUTURA ORGANIZACIONAL &bull; 15ª GRE
+          </div>
+
+          <h1 class="hero-gre-title fade-up fade-up-2">
+            Nossos <span class="hero-gre-accent">Setores</span>
+          </h1>
+
+          <p class="hero-gre-subtitle fade-up fade-up-3">
+            Conheça as unidades que compõem a 15ª Gerência Regional de Educação —
+            cada setor responsável por garantir serviços públicos de qualidade
+            para os municípios da regional.
+          </p>
+
+          <div class="hero-gre-ctas fade-up fade-up-4">
+            <a href="#setores" class="btn-gre-primary">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+              </svg>
+              Ver Setores
+            </a>
+            <a href="#graficos" class="btn-gre-secondary">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+              </svg>
+              Ver Dados
+            </a>
+          </div>
+
+          <div class="hero-gre-stats fade-up fade-up-5">
+            <div class="hero-stat-item">
+              <div class="hero-stat-num">12</div>
+              <div class="hero-stat-label">Setores Ativos</div>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat-item">
+              <div class="hero-stat-num">24</div>
+              <div class="hero-stat-label">Municípios</div>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat-item">
+              <div class="hero-stat-num">1.200</div>
+              <div class="hero-stat-label">Atendimentos/Mês</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="hero-gre-wave" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 56" preserveAspectRatio="none">
+        <path d="M0,40 C240,0 480,56 720,30 C960,4 1200,52 1440,22 L1440,56 L0,56 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+  <!-- FIM HERO -->
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- SETORES -->
+    <section class="section-setores" id="setores">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Estrutura Organizacional</span>
+          <h2 class="section-title">Nossos Setores</h2>
+          <p class="section-desc">Conheça as unidades de atendimento e suas responsabilidades dentro da 15ª Gerência Regional.</p>
+        </div>
+
+        <!-- Filtros -->
+        <div class="filter-bar d-flex flex-wrap justify-content-center gap-2 mb-5" id="filterBar">
+          <button class="filter-btn active" data-filter="all"><i class="bi bi-grid me-1"></i>Todos</button>
+          <button class="filter-btn" data-filter="administrativo"><i class="bi bi-briefcase me-1"></i>Administrativo</button>
+          <button class="filter-btn" data-filter="tecnico"><i class="bi bi-tools me-1"></i>Técnico</button>
+          <button class="filter-btn" data-filter="social"><i class="bi bi-people me-1"></i>Social</button>
+          <button class="filter-btn" data-filter="financeiro"><i class="bi bi-currency-dollar me-1"></i>Financeiro</button>
+        </div>
+
+        <!-- Cards -->
+        <div class="row g-4" id="setoresGrid">
+
+          <div class="col-sm-6 col-lg-4 setor-card-wrap" data-categoria="administrativo">
+            <div class="setor-card" tabindex="0">
+              <div class="setor-card-icon bg-primary-custom"><i class="bi bi-building"></i></div>
+              <div class="setor-card-body">
+                <span class="setor-tag tag-administrativo">Administrativo</span>
+                <h3 class="setor-card-title">Setor Administrativo</h3>
+                <p class="setor-card-desc">Coordenação geral das atividades internas, gestão de documentos, processos e apoio institucional.</p>
+                <ul class="setor-list">
+                  <li><i class="bi bi-check-circle-fill"></i>Gestão de Pessoal</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Protocolo e Arquivo</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Comunicação Interna</li>
+                </ul>
+              </div>
+              <div class="setor-card-footer">
+                <span class="setor-status status-ativo"><i class="bi bi-circle-fill me-1"></i>Ativo</span>
+                <span class="setor-ramal"><i class="bi bi-telephone me-1"></i>Ramal 101</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 setor-card-wrap" data-categoria="administrativo">
+            <div class="setor-card" tabindex="0">
+              <div class="setor-card-icon bg-green-custom"><i class="bi bi-person-badge"></i></div>
+              <div class="setor-card-body">
+                <span class="setor-tag tag-administrativo">Administrativo</span>
+                <h3 class="setor-card-title">Recursos Humanos</h3>
+                <p class="setor-card-desc">Gestão de servidores, benefícios, folha de pagamento, férias, licenças e capacitação profissional.</p>
+                <ul class="setor-list">
+                  <li><i class="bi bi-check-circle-fill"></i>Folha de Pagamento</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Férias e Licenças</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Capacitação</li>
+                </ul>
+              </div>
+              <div class="setor-card-footer">
+                <span class="setor-status status-ativo"><i class="bi bi-circle-fill me-1"></i>Ativo</span>
+                <span class="setor-ramal"><i class="bi bi-telephone me-1"></i>Ramal 102</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 setor-card-wrap" data-categoria="financeiro">
+            <div class="setor-card" tabindex="0">
+              <div class="setor-card-icon bg-accent-custom"><i class="bi bi-cash-stack"></i></div>
+              <div class="setor-card-body">
+                <span class="setor-tag tag-financeiro">Financeiro</span>
+                <h3 class="setor-card-title">Setor Financeiro</h3>
+                <p class="setor-card-desc">Execução orçamentária, controle de despesas, empenhos, liquidações e prestação de contas.</p>
+                <ul class="setor-list">
+                  <li><i class="bi bi-check-circle-fill"></i>Orçamento e Finanças</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Empenho e Liquidação</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Prestação de Contas</li>
+                </ul>
+              </div>
+              <div class="setor-card-footer">
+                <span class="setor-status status-ativo"><i class="bi bi-circle-fill me-1"></i>Ativo</span>
+                <span class="setor-ramal"><i class="bi bi-telephone me-1"></i>Ramal 103</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 setor-card-wrap" data-categoria="tecnico">
+            <div class="setor-card" tabindex="0">
+              <div class="setor-card-icon bg-primary-custom"><i class="bi bi-pc-display-horizontal"></i></div>
+              <div class="setor-card-body">
+                <span class="setor-tag tag-tecnico">Técnico</span>
+                <h3 class="setor-card-title">Tecnologia da Informação</h3>
+                <p class="setor-card-desc">Suporte técnico, manutenção de sistemas, redes, segurança da informação e infraestrutura digital.</p>
+                <ul class="setor-list">
+                  <li><i class="bi bi-check-circle-fill"></i>Suporte Técnico</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Redes e Sistemas</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Segurança Digital</li>
+                </ul>
+              </div>
+              <div class="setor-card-footer">
+                <span class="setor-status status-ativo"><i class="bi bi-circle-fill me-1"></i>Ativo</span>
+                <span class="setor-ramal"><i class="bi bi-telephone me-1"></i>Ramal 104</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 setor-card-wrap" data-categoria="social">
+            <div class="setor-card" tabindex="0">
+              <div class="setor-card-icon bg-green-custom"><i class="bi bi-heart-pulse"></i></div>
+              <div class="setor-card-body">
+                <span class="setor-tag tag-social">Social</span>
+                <h3 class="setor-card-title">Assistência Social</h3>
+                <p class="setor-card-desc">Atendimento à população vulnerável, programas sociais, benefícios e encaminhamentos assistenciais.</p>
+                <ul class="setor-list">
+                  <li><i class="bi bi-check-circle-fill"></i>Programas Sociais</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Benefícios Assistenciais</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Atendimento Familiar</li>
+                </ul>
+              </div>
+              <div class="setor-card-footer">
+                <span class="setor-status status-ativo"><i class="bi bi-circle-fill me-1"></i>Ativo</span>
+                <span class="setor-ramal"><i class="bi bi-telephone me-1"></i>Ramal 105</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 setor-card-wrap" data-categoria="administrativo">
+            <div class="setor-card" tabindex="0">
+              <div class="setor-card-icon bg-danger-custom"><i class="bi bi-journal-text"></i></div>
+              <div class="setor-card-body">
+                <span class="setor-tag tag-administrativo">Administrativo</span>
+                <h3 class="setor-card-title">Setor Jurídico</h3>
+                <p class="setor-card-desc">Assessoria jurídica, análise de contratos, processos administrativos e pareceres legais.</p>
+                <ul class="setor-list">
+                  <li><i class="bi bi-check-circle-fill"></i>Assessoria Jurídica</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Contratos e Convênios</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Processos Administrativos</li>
+                </ul>
+              </div>
+              <div class="setor-card-footer">
+                <span class="setor-status status-ativo"><i class="bi bi-circle-fill me-1"></i>Ativo</span>
+                <span class="setor-ramal"><i class="bi bi-telephone me-1"></i>Ramal 106</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 setor-card-wrap" data-categoria="social">
+            <div class="setor-card" tabindex="0">
+              <div class="setor-card-icon bg-primary-custom"><i class="bi bi-mortarboard"></i></div>
+              <div class="setor-card-body">
+                <span class="setor-tag tag-social">Social</span>
+                <h3 class="setor-card-title">Setor de Educação</h3>
+                <p class="setor-card-desc">Apoio às unidades escolares, supervisão pedagógica, formação docente e gestão escolar regional.</p>
+                <ul class="setor-list">
+                  <li><i class="bi bi-check-circle-fill"></i>Supervisão Pedagógica</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Formação de Professores</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Gestão Escolar</li>
+                </ul>
+              </div>
+              <div class="setor-card-footer">
+                <span class="setor-status status-ativo"><i class="bi bi-circle-fill me-1"></i>Ativo</span>
+                <span class="setor-ramal"><i class="bi bi-telephone me-1"></i>Ramal 107</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 setor-card-wrap" data-categoria="tecnico">
+            <div class="setor-card" tabindex="0">
+              <div class="setor-card-icon bg-accent-custom"><i class="bi bi-hammer"></i></div>
+              <div class="setor-card-body">
+                <span class="setor-tag tag-tecnico">Técnico</span>
+                <h3 class="setor-card-title">Infraestrutura</h3>
+                <p class="setor-card-desc">Conservação de bens patrimoniais, obras públicas, manutenção predial e serviços gerais.</p>
+                <ul class="setor-list">
+                  <li><i class="bi bi-check-circle-fill"></i>Manutenção Predial</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Obras e Reformas</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Serviços Gerais</li>
+                </ul>
+              </div>
+              <div class="setor-card-footer">
+                <span class="setor-status status-ativo"><i class="bi bi-circle-fill me-1"></i>Ativo</span>
+                <span class="setor-ramal"><i class="bi bi-telephone me-1"></i>Ramal 108</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 setor-card-wrap" data-categoria="financeiro">
+            <div class="setor-card" tabindex="0">
+              <div class="setor-card-icon bg-danger-custom"><i class="bi bi-clipboard2-check"></i></div>
+              <div class="setor-card-body">
+                <span class="setor-tag tag-financeiro">Financeiro</span>
+                <h3 class="setor-card-title">Controle Interno</h3>
+                <p class="setor-card-desc">Auditoria interna, fiscalização de processos, conformidade legal e transparência nos atos administrativos.</p>
+                <ul class="setor-list">
+                  <li><i class="bi bi-check-circle-fill"></i>Auditoria Interna</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Conformidade Legal</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Transparência</li>
+                </ul>
+              </div>
+              <div class="setor-card-footer">
+                <span class="setor-status status-ativo"><i class="bi bi-circle-fill me-1"></i>Ativo</span>
+                <span class="setor-ramal"><i class="bi bi-telephone me-1"></i>Ramal 109</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 setor-card-wrap" data-categoria="administrativo">
+            <div class="setor-card" tabindex="0">
+              <div class="setor-card-icon bg-green-custom"><i class="bi bi-megaphone"></i></div>
+              <div class="setor-card-body">
+                <span class="setor-tag tag-administrativo">Administrativo</span>
+                <h3 class="setor-card-title">Comunicação e Mídia</h3>
+                <p class="setor-card-desc">Divulgação de ações institucionais, assessoria de imprensa, redes sociais e comunicação com a sociedade.</p>
+                <ul class="setor-list">
+                  <li><i class="bi bi-check-circle-fill"></i>Assessoria de Imprensa</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Redes Sociais</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Publicações Oficiais</li>
+                </ul>
+              </div>
+              <div class="setor-card-footer">
+                <span class="setor-status status-ativo"><i class="bi bi-circle-fill me-1"></i>Ativo</span>
+                <span class="setor-ramal"><i class="bi bi-telephone me-1"></i>Ramal 110</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 setor-card-wrap" data-categoria="social">
+            <div class="setor-card" tabindex="0">
+              <div class="setor-card-icon bg-primary-custom"><i class="bi bi-bandaid"></i></div>
+              <div class="setor-card-body">
+                <span class="setor-tag tag-social">Social</span>
+                <h3 class="setor-card-title">Saúde do Servidor</h3>
+                <p class="setor-card-desc">Acompanhamento de saúde funcional, perícias médicas, afastamentos e qualidade de vida no trabalho.</p>
+                <ul class="setor-list">
+                  <li><i class="bi bi-check-circle-fill"></i>Perícia Médica</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Saúde Ocupacional</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Qualidade de Vida</li>
+                </ul>
+              </div>
+              <div class="setor-card-footer">
+                <span class="setor-status status-ativo"><i class="bi bi-circle-fill me-1"></i>Ativo</span>
+                <span class="setor-ramal"><i class="bi bi-telephone me-1"></i>Ramal 111</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 setor-card-wrap" data-categoria="financeiro">
+            <div class="setor-card" tabindex="0">
+              <div class="setor-card-icon bg-accent-custom"><i class="bi bi-cart3"></i></div>
+              <div class="setor-card-body">
+                <span class="setor-tag tag-financeiro">Financeiro</span>
+                <h3 class="setor-card-title">Compras e Licitações</h3>
+                <p class="setor-card-desc">Processos licitatórios, aquisição de bens e serviços, contratos e gestão do patrimônio público.</p>
+                <ul class="setor-list">
+                  <li><i class="bi bi-check-circle-fill"></i>Licitações Públicas</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Contratos e Atas</li>
+                  <li><i class="bi bi-check-circle-fill"></i>Gestão Patrimonial</li>
+                </ul>
+              </div>
+              <div class="setor-card-footer">
+                <span class="setor-status status-ativo"><i class="bi bi-circle-fill me-1"></i>Ativo</span>
+                <span class="setor-ramal"><i class="bi bi-telephone me-1"></i>Ramal 112</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="no-results text-center d-none" id="noResults">
+          <i class="bi bi-search"></i>
+          <p>Nenhum setor encontrado para este filtro.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRÁFICOS -->
+    <section class="section-graficos" id="graficos">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Transparência</span>
+          <h2 class="section-title">Dados e Estatísticas</h2>
+          <p class="section-desc">Acompanhe os indicadores de desempenho da 15ª Gerência Regional.</p>
+        </div>
+
+        <div class="d-flex justify-content-center mb-5">
+          <div class="period-filter">
+            <button class="period-btn active" data-period="mensal">Mensal</button>
+            <button class="period-btn" data-period="trimestral">Trimestral</button>
+            <button class="period-btn" data-period="anual">Anual</button>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="chart-card">
+              <div class="chart-card-header">
+                <h4 class="chart-title"><i class="bi bi-bar-chart me-2"></i>Atendimentos por Setor</h4>
+                <span class="chart-badge">2026</span>
+              </div>
+              <div class="chart-container"><canvas id="chartAtendimentos"></canvas></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="chart-card">
+              <div class="chart-card-header">
+                <h4 class="chart-title"><i class="bi bi-pie-chart me-2"></i>Setores por Categoria</h4>
+                <span class="chart-badge">Distribuição</span>
+              </div>
+              <div class="chart-container"><canvas id="chartCategorias"></canvas></div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="chart-card">
+              <div class="chart-card-header">
+                <h4 class="chart-title"><i class="bi bi-graph-up me-2"></i>Evolução de Atendimentos</h4>
+                <span class="chart-badge">Histórico</span>
+              </div>
+              <div class="chart-container chart-container-wide"><canvas id="chartEvolucao"></canvas></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+          
+    </section>
+
+  </main>
+
+  <!-- FIM CONTEÚDO -->
+
+  <div class="gov-divider" aria-hidden="true">
+    <span class="gov-stripe gov-yellow"></span>
+    <span class="gov-stripe gov-red"></span>
+    <span class="gov-stripe gov-blue"></span>
+    <span class="gov-stripe gov-green"></span>
+    <span class="gov-stripe gov-black"></span>
+  </div>
+
+  <footer id="footer" class="site-footer">
+    <div class="container footer-main">
+      <div class="row g-5">
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="mb-4">
+            <img src="public/logo_15gre.png" alt="15ª GRE" class="footer-logo" onerror="this.style.display='none'">
+          </div>
+          <p class="footer-desc">
+            Responsável pela gestão e supervisão das unidades de educação básica nos 15 municípios da regional,
+            promovendo qualidade, equidade e inovação no ensino público estadual.
+          </p>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h6 class="footer-col-heading">Links Úteis</h6>
+          <ul class="footer-link-list">
+            <li><a href="#">SEECT Paraíba</a></li>
+            <li><a href="#">Governo da Paraíba</a></li>
+            <li><a href="#">SIAGE</a></li>
+            <li><a href="#">Portal do Professor</a></li>
+            <li><a href="#">INEP</a></li>
+            <li><a href="#">MEC</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h6 class="footer-col-heading">Navegação</h6>
+          <ul class="footer-link-list">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#escolas">Escolas</a></li>
+            <li><a href="#indicadores">Indicadores</a></li>
+            <li><a href="#setores">Setores</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h6 class="footer-col-heading">Contato</h6>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+              <span>R. Padre Rolim, 270 — Centro<br>Queimadas — PB, CEP 58180-000</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+              <span>(83) 3371-0000</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+              <span>15gre@seect.pb.gov.br</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              <span>Segunda a Sexta: 7h às 13h</span>
+            </div>
+          </div>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="YouTube">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/>
+                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="WhatsApp">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom-bar">
+      <div class="container footer-bottom-inner">
+        <span class="footer-copyright">© 2026 15ª GRE — Paraíba. Todos os direitos reservados.</span>
+        <div class="footer-policies">
+          <a href="#">Política de Privacidade</a>
+          <span class="footer-sep">|</span>
+          <a href="#">Acessibilidade</a>
+          <span class="footer-sep">|</span>
+          <a href="#">Mapa do Site</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- FIM FOOTER -->
+
+  <button class="btn-back-top" id="backTop" aria-label="Voltar ao topo"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
